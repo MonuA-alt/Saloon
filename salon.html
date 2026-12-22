@@ -36,7 +36,10 @@ nav a:hover{color:#ff4d8d}
 form{background:#111;color:#fff;padding:30px;border-radius:15px;display:grid;gap:12px}
 form input,form select,form textarea{padding:13px;border-radius:10px;border:none;outline:none;width:100%}
 form label{font-size:14px;color:#ccc}
+.contact-box{background:#fff;border-radius:15px;box-shadow:0 5px 20px rgba(0,0,0,.08);padding:25px;text-align:center;margin-top:20px}
+.contact-box a{color:#ff4d8d;font-weight:700;text-decoration:none}
 footer{background:#111;color:#aaa;text-align:center;padding:25px;margin-top:20px}
+footer a{color:#ff4d8d;text-decoration:none;font-weight:700}
 .wa{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;box-shadow:0 5px 15px rgba(0,0,0,.3);z-index:999}
 @media(max-width:600px){.hero h1{font-size:30px} nav{display:none}}
 </style>
@@ -117,12 +120,19 @@ footer{background:#111;color:#aaa;text-align:center;padding:25px;margin-top:20px
     <input type="date" id="date" required>
     <button type="submit" class="btn">Confirm Booking on WhatsApp →</button>
   </form>
+
+  <div class="contact-box">
+    <h3 style="margin-bottom:8px;">📞 Contact Us</h3>
+    <p>📱 Phone: <a href="tel:+918580658319">+91 85806 58319</a></p>
+    <p style="margin-top:8px;">📧 Email: <a href="mailto:arshit007sharma@gmail.com">arshit007sharma@gmail.com</a></p>
+    <p style="margin-top:8px; color:#777; font-size:14px;">📍 Main Road, Shimla, Himachal Pradesh | Open: 10 AM - 8 PM</p>
+  </div>
 </section>
 
 <footer>
   <h3 style="color:#fff">MARKO SALON</h3>
   <p>Main Road, Shimla, Himachal Pradesh | Open: 10 AM - 8 PM (All Days)</p>
-  <p>📞 +91 85806 58319 | 📸 @markosalon.shimla</p>
+  <p>📞 +91 85806 58319 | 📧 <a href="mailto:arshit007sharma@gmail.com">arshit007sharma@gmail.com</a> | 📸 @markosalon.shimla</p>
   <p style="margin-top:10px">© 2026 Marko Salon. Made with ❤️ in Shimla</p>
 </footer>
 
