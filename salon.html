@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marko Salon | Hair, Beauty & Grooming - Shimla</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#fff5f7;color:#222}
+header{background:#111;color:#fff;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
+.logo{font-size:24px;font-weight:800;color:#ff4d8d}
+.logo span{color:#fff}
+nav a{color:#fff;text-decoration:none;margin-left:20px;font-weight:600}
+nav a:hover{color:#ff4d8d}
+.hero{background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200');background-size:cover;background-position:center;color:#fff;text-align:center;padding:90px 20px}
+.hero h1{font-size:42px;line-height:1.2}
+.hero h1 span{color:#ff4d8d}
+.hero p{margin:15px 0 25px;font-size:18px}
+.btn{background:#ff4d8d;color:#fff;padding:13px 28px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block;border:none;cursor:pointer}
+.btn2{background:#fff;color:#111;padding:13px 28px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block;margin-left:10px}
+.section{padding:50px 5%;max-width:1100px;margin:auto}
+.section h2{text-align:center;font-size:32px;margin-bottom:5px}
+.section p.sub{text-align:center;color:#777;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.1);text-align:center;padding-bottom:20px}
+.card img{width:100%;height:180px;object-fit:cover}
+.card h3{margin:15px 0 5px}
+.card p{color:#777;padding:0 15px;font-size:14px}
+.price{color:#ff4d8d;font-weight:800;font-size:18px;margin:10px 0;display:block}
+.services{background:#fff;border-radius:15px;box-shadow:0 5px 20px rgba(0,0,0,.08);padding:25px}
+.row{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px dashed #ddd}
+.row:last-child{border:none}
+.row b{color:#ff4d8d}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.gallery img{width:100%;height:200px;object-fit:cover;border-radius:12px}
+form{background:#111;color:#fff;padding:30px;border-radius:15px;display:grid;gap:12px}
+form input,form select,form textarea{padding:13px;border-radius:10px;border:none;outline:none;width:100%}
+form label{font-size:14px;color:#ccc}
+footer{background:#111;color:#aaa;text-align:center;padding:25px;margin-top:20px}
+.wa{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;box-shadow:0 5px 15px rgba(0,0,0,.3);z-index:999}
+@media(max-width:600px){.hero h1{font-size:30px} nav{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">MARKO <span>SALON</span></div>
+  <nav><a href="#home">Home</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#book">Book Now</a></nav>
+  <a href="#book" class="btn" style="padding:8px 18px">Book Appointment</a>
+</header>
+
+<section class="hero" id="home">
+  <p>✂️ SHIMLA'S NO.1 SALON ✂️</p>
+  <h1>Look Good, <span>Feel Amazing</span><br>Every Single Day</h1>
+  <p>Haircut • Hair Spa • Facial • Makeup • Manicure & More</p>
+  <a href="#book" class="btn">Book Appointment →</a>
+  <a href="tel:+919876543210" class="btn2">📞 Call Now</a>
+  <p style="margin-top:20px;font-size:14px">⭐ 4.9 Rating | 5000+ Happy Customers | Open 10 AM - 8 PM</p>
+</section>
+
+<section class="section">
+  <h2>Our Popular Services</h2>
+  <p class="sub">Best Price, Best Quality, Best Experience</p>
+  <div class="grid">
+    <div class="card"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600"><h3>Haircut & Styling</h3><p>Trendy cut, wash, blow dry & styling for Men & Women</p><span class="price">₹199 onwards</span><a href="#book" class="btn" style="padding:8px 20px">Book</a></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?w=600"><h3>Facial & Cleanup</h3><p>Lotus / O3+ Facial, D-Tan, Cleanup for glowing skin</p><span class="price">₹499 onwards</span><a href="#book" class="btn" style="padding:8px 20px">Book</a></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=600"><h3>Hair Spa & Keratin</h3><p>Smooth, silky & shiny hair with Keratin & Spa treatment</p><span class="price">₹999 onwards</span><a href="#book" class="btn" style="padding:8px 20px">Book</a></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600"><h3>Bridal Makeup</h3><p>HD / Airbrush Bridal Makeup with full package</p><span class="price">₹4999 onwards</span><a href="#book" class="btn" style="padding:8px 20px">Book</a></div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <h2>Full Price List</h2>
+  <p class="sub">Transparent Pricing - No Hidden Charges</p>
+  <div class="services">
+    <div class="row"><span>✂️ Haircut (Men)</span><b>₹199</b></div>
+    <div class="row"><span>✂️ Haircut (Women)</span><b>₹299</b></div>
+    <div class="row"><span>🧖 Hair Spa</span><b>₹999</b></div>
+    <div class="row"><span>💆 Facial (Lotus)</span><b>₹799</b></div>
+    <div class="row"><span>🧴 Cleanup</span><b>₹499</b></div>
+    <div class="row"><span>💅 Manicure + Pedicure</span><b>₹899</b></div>
+    <div class="row"><span>🎨 Hair Colour</span><b>₹1299</b></div>
+    <div class="row"><span>💄 Party Makeup</span><b>₹1999</b></div>
+    <div class="row"><span>👰 Bridal Makeup</span><b>₹4999</b></div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <h2>Our Work Gallery</h2>
+  <p class="sub">Real work, Real customers</p>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600">
+    <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=600">
+    <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600">
+    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=600">
+  </div>
+</section>
+
+<section class="section" id="book">
+  <h2>Book Your Appointment</h2>
+  <p class="sub">Form bharein, hum aapko call karke confirm karenge</p>
+  <form onsubmit="bookNow(event)">
+    <label>Your Name</label>
+    <input type="text" id="name" placeholder="Apna naam likhein" required>
+    <label>Phone Number</label>
+    <input type="tel" id="phone" placeholder="98765 43210" required>
+    <label>Service Chunein</label>
+    <select id="service">
+      <option>Haircut - ₹199</option>
+      <option>Facial - ₹799</option>
+      <option>Hair Spa - ₹999</option>
+      <option>Hair Colour - ₹1299</option>
+      <option>Bridal Makeup - ₹4999</option>
+      <option>Other</option>
+    </select>
+    <label>Date</label>
+    <input type="date" id="date" required>
+    <button type="submit" class="btn">Confirm Booking on WhatsApp →</button>
+  </form>
+</section>
+
+<footer>
+  <h3 style="color:#fff">MARKO SALON</h3>
+  <p>Main Road, Shimla, Himachal Pradesh | Open: 10 AM - 8 PM (All Days)</p>
+  <p>📞 98765 43210 | 📸 @markosalon.shimla</p>
+  <p style="margin-top:10px">© 2026 Marko Salon. Made with ❤️ in Shimla</p>
+</footer>
+
+<a class="wa" href="https://wa.me/919876543210?text=Hi%20Marko%20Salon,%20mujhe%20appointment%20book%20karni%20hai">💬</a>
+
+<script>
+function bookNow(e){
+  e.preventDefault();
+  let name=document.getElementById('name').value;
+  let phone=document.getElementById('phone').value;
+  let service=document.getElementById('service').value;
+  let date=document.getElementById('date').value;
+  let msg=`Hi Marko Salon!%0A%0AMera Naam: ${name}%0APhone: ${phone}%0AService: ${service}%0ADate: ${date}%0A%0AMujhe appointment book karni hai.`;
+  window.open(`https://wa.me/919876543210?text=${msg}`,'_blank');
+  alert('Shukriya '+name+'! WhatsApp khul raha hai, wahan se confirm kar do.');
+}
+</script>
+</body>
+</html>
